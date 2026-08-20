@@ -1,0 +1,19 @@
+{
+  "wheel_id": 151,
+  "structure": "umbrella",
+  "slug": "newcastlehomeloanbroker-101",
+  "project": "mortgage-broker-newcastle-comparison-5de0a6fee70cd6982e3e670043",
+  "parent_t1_ref": "newcastlehomeloanbroker-150",
+  "node_role": "feeder",
+  "money_target": "newcastlehomeloanbroker.com.au",
+  "primary_kw": "mortgage broker newcastle comparison",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-newcastle-comparison-5de0a6fee70cd6982e3e670043/",
+  "writeback_nonce": "dbcece984d83fe6e",
+  "links": [
+    {
+      "target_url": "https://mortgage-broker-newcastle-8fd1863b04750a41455459f436b3265554.surge.sh/",
+      "anchor": "mortgage broker newcastle",
+      "rel": "follow"
+    }
+  ]
+}
